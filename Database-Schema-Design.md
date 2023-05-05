@@ -1,5 +1,3 @@
-## Database Schema Design
-
 <!--!!START SILENT -->
 ![airbnb-database-schema]
 
