@@ -415,6 +415,56 @@ Returns the details of a spot specified by its id.
     }
     ```
 
+### Get all of a Spot's Images based on Spot id
+
+Returns the details of all of a spot's images based on the spot's id.
+
+* Require Authentication: false
+* Request
+  <!--!!START SILENT -->
+  * Method: GET
+  * URL: /api/spots/:spotId/images
+  <!--!!END -->
+  <!--!!ADD -->
+  <!-- * Method: ? -->
+  <!-- * URL: ? -->
+  <!--!!END_ADD -->
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+```json
+      "SpotImages": [
+        {
+          "id": 1,
+          "url": "image url",
+          "preview": true
+        },
+        {
+          "id": 2,
+          "url": "image url",
+          "preview": false
+        }
+      ]
+```
+
+
+* Error response: Couldn't find a Spot with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Spot couldn't be found"
+    }
+    ```
+
 ### Create a Spot
 
 Creates and returns a new spot.
